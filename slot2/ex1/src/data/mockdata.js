@@ -8,14 +8,14 @@ export const hoas = [
 ];
 
 export const profiles = [
-  { id: 'SE001', name: 'Nguyen Van A',  img: '/images/anhSu.jpg' },
-  { id: 'SE002', name: 'Tran Thi B',   img: '/images/anhSu.jpg' },
-  { id: 'SE003', name: 'Le Van C',      img: '/images/anhSu.jpg' },
-  { id: 'SE004', name: 'Pham Thi D',   img: '/images/anhSu.jpg' },
-  { id: 'SE005', name: 'Hoang Van E',  img: '/images/anhSu.jpg' },
-  { id: 'SE006', name: 'Nguyen Thi F', img: '/images/anhSu.jpg' },
-  { id: 'SE007', name: 'Do Van G',     img: '/images/anhSu.jpg' },
-  { id: 'SE008', name: 'Bui Thi H',   img: '/images/anhSu.jpg' },
-  { id: 'SE009', name: 'Vo Van I',     img: '/images/anhSu.jpg' },
-  { id: 'SE010', name: 'Dang Thi K',  img: '/images/anhSu.jpg' },
+  { id: 'SE001', name: 'hoa 1',  img: '/images/hoa1.jpg' },
+  { id: 'SE002', name: 'hoa 2',   img: '/images/hoa2.jpg' },
+  { id: 'SE003', name: 'hoa 3',      img: '/images/hoa3.jpg' },
+  { id: 'SE004', name: 'hoa 4',   img: '/images/hoa4.jpg' },
+  { id: 'SE005', name: 'hoa 5',  img: '/images/hoa5.jpg' },
+  { id: 'SE006', name: 'hoa 6', img: '/images/hoa6.jpg' },
+  { id: 'SE007', name: 'hoa 7',     img: '/images/hoa7.jpg' },
+  { id: 'SE008', name: 'hoa 8',   img: '/images/hoa1.jpg' },
+  { id: 'SE009', name: 'hoa 9',     img: '/images/hoa8.jpg' },
+  { id: 'SE010', name: 'hoa 10',  img: '/images/hoa9.jpg' },
 ];

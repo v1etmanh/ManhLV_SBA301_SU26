@@ -7,7 +7,7 @@ import { hoas, profiles } from './data/mockdata';
 function App() {
   return (
     <>
-    <h1>heheheh</h1>
+    <h1>hoa ơi hoa</h1>
       {/* Slide dùng data slides */}
       <SlideShow slides={hoas} />
 
