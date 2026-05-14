@@ -1,17 +1,17 @@
 import 'bootstrap/dist/css/bootstrap.min.css';
 import { Container, Row, Col } from 'react-bootstrap';
-import SlideShow from './components/SlideShow';
+import Carousel from './components/Carousel';
 import MyProfile from './components/MyProfile';
-import { hoas, profiles } from './data/mockdata';
+import { listBanner } from './data/bannerData';
+import { profiles } from './data/profileData';
 
 function App() {
   return (
     <>
-    <h1>hoa ơi hoa</h1>
-      {/* Slide dùng data slides */}
-      <SlideShow slides={hoas} />
+      {/* Carousel tự động slide ảnh từ listBanner */}
+      <Carousel listBanner={listBanner} />
 
-      {/* List profiles dùng data profiles */}
+      {/* List profiles */}
       <Container className="my-5">
         <h2 className="mb-4 text-center">All Profiles</h2>
         <Row xs={1} sm={2} md={3} className="g-4">

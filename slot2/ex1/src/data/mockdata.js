@@ -1,4 +1,4 @@
-export const hoas = [
+export const listBanner = [
   { id: 1, title: 'Welcome to FPT', description: 'Nơi đào tạo tài năng công nghệ.', img: '/images/hoa1.jpg' },
   { id: 2, title: 'Student Life', description: 'Môi trường học tập năng động.', img: '/images/hoa2.jpg' },
   { id: 3, title: 'Technology', description: 'Ứng dụng công nghệ tiên tiến.', img: '/images/hoa3.jpg' },
